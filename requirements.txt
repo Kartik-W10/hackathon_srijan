@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+xgboost==1.7.3
+shap
+matplotlib
+geopy
